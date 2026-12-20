@@ -1,0 +1,7 @@
+operation,openmp_us,opencl_total_us,copy_in_us,kernel_us,copy_out_us
+vector-times-vector,4913.35,11060.06,7038.80,569.90,3451.35
+matrix-times-vector,21484.21,38538.79,36809.33,1698.93,30.53
+matrix-times-matrix,18980.65,2280.42,727.78,1174.56,378.07
+reduce,2239.43,3624.57,3424.81,190.35,9.41
+scan-inclusive,6133.89,7707.74,3440.79,676.13,3590.82
+filter,4043.59,858.64,511.89,85.86,260.89

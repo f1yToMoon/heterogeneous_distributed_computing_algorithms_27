@@ -1,0 +1,6 @@
+Platform name: NVIDIA CUDA
+Device name: NVIDIA GeForce RTX 4060 Ti
+           function             OpenMP       OpenCL total     OpenCL copy-in      OpenCL kernel    OpenCL copy-out   OpenMP bandwidth   OpenCL bandwidth
+vector-times-vector          4913.35us         11060.06us          7038.80us           569.90us          3451.35us          25.61GB/s         220.79GB/s
+matrix-times-vector         21484.21us         38538.79us         36809.33us          1698.93us            30.53us          19.53GB/s         246.93GB/s
+matrix-times-matrix         18980.65us          2280.42us           727.78us          1174.56us           378.07us           0.66GB/s          10.71GB/s
