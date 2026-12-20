@@ -3,5 +3,4 @@ build/
 out.ogv
 out.ppm
 out.png
-!results/out.*
 __pycache__/
