@@ -1,4 +1,4 @@
-projects := super-boring-task reduce-scan filter ray-tracing sph
+projects := linear-algebra reduce-scan filter ray-tracing sph
 .PHONY: all $(projects) check bench report clean
 all: $(projects)
 $(projects):

@@ -73,7 +73,7 @@ void product(OpenCL& gpu, const char* name, const A& a, const B& b, C result, C 
 int main(int argc, char** argv) {
     return run([&] {
         if (argc != 1 && argc != 4)
-            throw std::invalid_argument("Usage: super-boring-task [vector_size mv_size mm_size]");
+            throw std::invalid_argument("Usage: linear-algebra [vector_size mv_size mm_size]");
         int nv = argc == 4 ? positive_int(argv[1], 1<<28) : 1024*1024*10;
         int mv = argc == 4 ? positive_int(argv[2], 32768) : 10240;
         int mm = argc == 4 ? positive_int(argv[3], 32768) : 1024;

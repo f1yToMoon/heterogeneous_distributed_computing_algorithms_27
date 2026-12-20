@@ -1,4 +1,4 @@
-"""Run the five binaries and keep raw timings, CSV tables and example images."""
+"""Run the benchmarks and keep raw timings, CSV tables and example images."""
 import csv
 import os
 from pathlib import Path
@@ -33,7 +33,7 @@ def numeric(folder):
         writer = csv.writer(out)
         writer.writerow(["operation", "openmp_us", "opencl_total_us", "copy_in_us",
                          "kernel_us", "copy_out_us"])
-        for task in ("super-boring-task", "reduce-scan", "filter"):
+        for task in ("linear-algebra", "reduce-scan", "filter"):
             log = execute(task, [], folder)
             (RESULTS / "logs" / f"{task}.txt").write_text(log)
             print(log, flush=True)

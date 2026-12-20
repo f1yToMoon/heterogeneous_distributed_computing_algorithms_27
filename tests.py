@@ -27,7 +27,7 @@ def compare(task, args, file, dimensions, tolerance, folder):
 
 def check(folder):
     for sizes in [(1, 1, 1), (1025, 271, 53), (4096, 512, 64)]:
-        execute("super-boring-task", sizes, folder)
+        execute("linear-algebra", sizes, folder)
     print("Products: single element, partial and complete tiles passed")
     for n in (1, 511, 512, 513, 512*512 + 17):
         execute("reduce-scan", [n], folder)
